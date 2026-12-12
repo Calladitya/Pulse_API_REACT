@@ -8,4 +8,5 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
+  base:'/Pulse_API_REACT/ ',  
 })
